@@ -1,0 +1,6 @@
+{
+  "name": "Big Bang Theory Snake Game",
+  "description": "A snake.io-style game featuring characters from The Big Bang Theory, with unique abilities and voice command integration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
